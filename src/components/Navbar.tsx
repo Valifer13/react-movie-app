@@ -2,7 +2,7 @@ import { Link } from "react-router";
 
 export default function Navbar() {
     return (
-        <header className="relative flex flex-wrap sm:justify-start sm:flex-nowrap w-full py-3 bg-navbar border-b border-navbar-line">
+        <header className="sticky top-0 left-0 right-0 flex flex-wrap sm:justify-start sm:flex-nowrap w-full py-3 bg-navbar border-b border-navbar-line z-999">
             <nav className="max-w-340 w-full mx-auto px-4 sm:flex sm:items-center sm:justify-between">
                 <div className="flex items-center justify-between">
                     <Link className="flex-none text-xl font-semibold text-foreground focus:outline-hidden focus:opacity-80" to="/" aria-label="Brand">

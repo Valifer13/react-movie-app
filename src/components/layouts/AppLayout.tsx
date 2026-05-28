@@ -12,7 +12,7 @@ export default function AppLayout() {
     return (
         <div>
             <Navbar />
-            <main className="container mx-auto">
+            <main className="container mx-auto min-h-screen py-10">
                 <Outlet />
             </main>
         </div>

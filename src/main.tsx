@@ -10,6 +10,7 @@ import Dropzone from "dropzone";
 import noUiSlider from "nouislider";
 import DataTable from "datatables.net";
 import { Calendar } from "vanilla-calendar-pro";
+import { MovieProvider } from './contexts/MovieContext';
 window.$ = $;
 window.jQuery = $;
 window._ = _;
@@ -21,7 +22,9 @@ window.VanillaCalendarPro = Calendar;
 import("preline").then(() => {
   createRoot(document.getElementById('root')!).render(
     <StrictMode>
-      <RouterProvider router={router} />
+      <MovieProvider>
+        <RouterProvider router={router} />
+      </MovieProvider>
     </StrictMode>,
   )
 })
